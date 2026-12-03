@@ -1,5 +1,5 @@
 /*
- * Phone Number item plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Phone Number item plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.phoneInput.init( itemName, options, initFn ) is called by the render procedure. The user types in the tel
  * field #<itemName>; intl-tel-input (MIT, with libphonenumber) adds the country list, formats and checks the number.

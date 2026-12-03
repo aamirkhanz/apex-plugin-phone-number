@@ -10,7 +10,7 @@ A phone field with a country list and flags that formats and checks numbers for 
 |---|---|
 | **Type** | Item plug-in |
 | **Internal name** | `COM.TECHREVX.PHONE_INPUT` |
-| **Version** | 1.0 |
+| **Version** | 1.1 |
 | **Requires** | Oracle APEX 26.2 or later |
 | **License** | MIT |
 
@@ -146,4 +146,4 @@ MIT, see [LICENSE](LICENSE). The included libraries keep their own licenses.
 
 ## More plug-ins
 
-Documentation, updates and more plug-ins for Oracle APEX by [TechRevX](https://www.techrevx.com).
+Documentation, updates, more plug-ins and UI kits for Oracle APEX by [Aamir Sohail](https://github.com/aamirkhanz).

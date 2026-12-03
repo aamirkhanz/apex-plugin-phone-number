@@ -1,4 +1,4 @@
--- Phone Number item plug-in (TechRevX, www.techrevx.com)
+-- Phone Number item plug-in (Aamir Sohail)
 -- render:   a tel field (id = item name) for the user and a hidden input with the value in the Value Format;
 --           techrevx.phoneInput.init (phone-input.js) adds the country list with intl-tel-input (MIT).
 -- validate: on the server, a value in E.164 has to look like +<country code><number>, other formats like a
